@@ -18,6 +18,8 @@ Necesita [Claude Code](https://claude.com/claude-code), unos 5 GB libres e inter
 3. Abra Claude Code **en esa carpeta**.
 4. Copie el texto de [PROMPT-PARA-EL-CLAUDE-DE-MI-HERMANO.md](PROMPT-PARA-EL-CLAUDE-DE-MI-HERMANO.md) y péguelo.
 
+Use una carpeta de nombre corto como esa: Windows falla con rutas muy largas («la ruta de acceso es demasiado larga»). Con el ZIP queda una carpeta dentro de otra; trabaje siempre en la que tiene `INSTALAR.cmd`.
+
 No mueva la carpeta después: las skills guardan su ruta. Si la mueve, ejecute `INSTALAR.cmd` otra vez.
 Si Windows muestra «Windows protegió su PC», es porque el archivo viene de internet: puede leerlo con el Bloc de notas antes de aceptarlo.
 
