@@ -147,7 +147,12 @@ def filmar(vid, carpeta, trozo=60):
 
 
 def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
     vid = sys.argv[1]; carpeta = AQUI / "salida" / vid
+    if not (carpeta / "tiempos.json").exists():      # la imagen se mueve con la voz: sin ella no hay video
+        print("Falta la voz: la creo con la gratuita (voz.py)", flush=True)
+        subprocess.run([sys.executable, str(AQUI / "voz.py"), vid], check=True)
     if "--hoja" in sys.argv:
         i = sys.argv.index("--hoja"); n = int(sys.argv[i + 1]) if len(sys.argv) > i + 1 else 12
         return hoja(vid, n, 2, carpeta / "hoja.jpg", 270, 6)
