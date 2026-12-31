@@ -1,0 +1,156 @@
+{
+ "semana": 1,
+ "voz": "en-US-AvaMultilingualNeural",
+ "nota": "Cada línea de 'voz_texto' es una frase. Después de cambiar un texto: python motor/voz.py <id> y python motor/hacer.py <id>.",
+ "videos": [
+  {
+   "id": "1-pase-de-la-cama",
+   "dia": "Lunes",
+   "tipo": "consejo",
+   "tema": "dormir",
+   "titular": "Vaso de agua n.º 5",
+   "mecanismo": "painRecognition: el quinto vaso de agua de la noche",
+   "voz_texto": [
+    "Su hijo no tiene sed.",
+    "Pide agua, pide baño, pide otro cuento, para no dormirse.",
+    "Esta noche, dele una tarjeta.",
+    "Es su pase, y vale una sola salida de la cama.",
+    "¿Se levanta? La entrega, y se acabaron las salidas.",
+    "En un estudio con niños de tres a seis años, los del pase salieron y llamaron menos.",
+    "Hágala hoy, con un cartón y un marcador.",
+    "Y envíesela a la mamá del quinto vaso de agua."
+   ],
+   "texto": "¿Ya va por el quinto vaso de agua? 💧\n\nEl pase de la cama:\n1️⃣ Recorte un cartón y escriba «1 salida».\n2️⃣ Entréguelo al apagar la luz.\n3️⃣ Si se levanta (agua, baño o un abrazo), entrega el pase.\n4️⃣ Sin pase, de vuelta a la cama, con cariño y sin conversación.\n\nEnvíeselo a la mamá que lo necesita esta noche 🌙\n\nFuente: Moore y otros, 2007, Journal of Pediatric Psychology (19 niños de 3 a 6 años).",
+   "etiquetas": "#rutinadenoche #mamasecuador #crianza #horadedormir #tumarca",
+   "fecha": "2027-01-04",
+   "hora": "19:30"
+  },
+  {
+   "id": "2-a-que-hora-dormido",
+   "dia": "Martes",
+   "tipo": "consejo",
+   "tema": "dormir",
+   "titular": "6:00 a. m. − 10 horas",
+   "mecanismo": "questionGap: una cuenta que la mamá quiere terminar",
+   "voz_texto": [
+    "¿A qué hora debería estar dormido su hijo?",
+    "Cuente hacia atrás, desde la hora en que se levanta.",
+    "Digamos que es a las seis.",
+    "De tres a cinco años necesita al menos diez horas: dormido a las ocho.",
+    "De seis a doce años, al menos nueve: dormido a las nueve.",
+    "Ojo: dormido, no acostado.",
+    "Guárdelo, y mire el reloj esta noche."
+   ],
+   "texto": "La cuenta que casi nadie hace ⏰\n\nSi se levanta a las 6:00:\n🧸 De 3 a 5 años (10 a 13 horas, contando siestas): dormido a las 8:00 p. m.\n🎒 De 6 a 12 años (9 a 12 horas): dormido a las 9:00 p. m.\n\nGuárdelo 📌 ¿A qué hora se duerme el suyo? Cuéntenos.\n\nFuente: Academia Americana de Medicina del Sueño (AASM), 2016.",
+   "etiquetas": "#sueñoinfantil #mamasecuador #rutinadenoche #crianza #tumarca",
+   "fecha": "2027-01-05",
+   "hora": "19:30"
+  },
+  {
+   "id": "3-el-techo-se-abre",
+   "dia": "Miércoles",
+   "tipo": "producto",
+   "tema": "proyector astronauta",
+   "producto": "proyector",
+   "titular": "No es una lámpara",
+   "mecanismo": "patternInterrupt: el techo desaparece",
+   "voz_texto": [
+    "Apague la luz.",
+    "Y mire el techo.",
+    "Este astronauta convierte el cuarto en una galaxia.",
+    "Se maneja con control remoto, sin levantarse de la cama.",
+    "Y apagar la luz pasa a ser la parte divertida.",
+    "¿A quién le pondría este cielo?"
+   ],
+   "texto": "Apagar la luz puede ser la mejor parte del día 🌌\n\nProyector astronauta: estrellas y galaxia de colores en el techo, con control remoto.\n\n¿A quién le pondría este cielo? Etiquétele 👇\n\nEnvío gratis a todo el Ecuador y paga al recibir.",
+   "etiquetas": "#proyectorastronauta #cuartoinfantil #ideasderegalo #ecuador #tumarca",
+   "fecha": "2027-01-06",
+   "hora": "19:30"
+  },
+  {
+   "id": "4-la-letra-desaparece",
+   "dia": "Jueves",
+   "tipo": "producto",
+   "tema": "cuaderno mágico",
+   "producto": "cuaderno",
+   "titular": "¿Dónde quedó la A?",
+   "mecanismo": "questionGap: la letra se borra delante de uno",
+   "voz_texto": [
+    "Esta letra va a desaparecer.",
+    "Mírela bien.",
+    "Las letras vienen hundidas en el papel, y el lápiz sigue el camino.",
+    "La tinta se borra sola, y su hijo practica otra vez en la misma hoja.",
+    "Son cuatro cuadernos: letras, números, dibujo y sumas.",
+    "¿Cuál letra le cuesta más? Cuéntenos abajo."
+   ],
+   "texto": "Escribe, se borra sola y vuelve a practicar ✏️\n\nCuaderno mágico de caligrafía: letras hundidas en el papel que guían el lápiz. Vienen 4 cuadernos (letras, números, dibujo y sumas) con su lápiz. Desde 3 años.\n\n¿Cuál letra le cuesta más a su hijo? 👇",
+   "etiquetas": "#caligrafia #aprenderaescribir #preescolar #mamasecuador #tumarca",
+   "fecha": "2027-01-07",
+   "hora": "19:30"
+  },
+  {
+   "id": "5-tienen-melatonina",
+   "dia": "Viernes",
+   "tipo": "pregunta real",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "Lea la etiqueta",
+   "mecanismo": "proofFirst: una pregunta real contestada con la etiqueta",
+   "voz_texto": [
+    "¿Estas gomitas tienen melatonina?",
+    "No. Es citrato de magnesio.",
+    "Cien miligramos por porción, y sin azúcar.",
+    "Desde los dos años.",
+    "Su etiqueta dice: apoyo para la calma y la relajación.",
+    "Es un suplemento, no un medicamento.",
+    "¿Qué más quiere saber? Pregunte abajo, y le respondemos."
+   ],
+   "texto": "Nos lo preguntan por WhatsApp y aquí está la respuesta 💬\n\n❌ Melatonina: no tiene.\n✅ Citrato de magnesio, 100 mg por porción.\n✅ Sin azúcar, vegetariana y sin gluten.\n✅ Desde 2 años. 60 gomitas.\n\n¿Qué más quiere saber? Pregunte abajo 👇\n\nSuplemento alimenticio. No es un medicamento.",
+   "etiquetas": "#gomitasdemagnesio #mamasecuador #sinazucar #rutinadenoche #tumarca",
+   "fecha": "2027-01-08",
+   "hora": "19:30"
+  },
+  {
+   "id": "6-sin-la-tablet",
+   "dia": "Sábado",
+   "tipo": "producto",
+   "tema": "mesa jirafa",
+   "producto": "mesa-jirafa",
+   "titular": "Batería: 0 %",
+   "mecanismo": "painRecognition: la tablet se apaga y empieza el aburrimiento",
+   "voz_texto": [
+    "¿Y ahora qué hace sin la tablet?",
+    "Esta jirafa proyecta un dibujo sobre la hoja.",
+    "Su hijo lo repasa con el lápiz, línea por línea.",
+    "Se apaga la jirafa, y el dibujo se queda. Lo hizo él.",
+    "Cambia el disco, y empieza otro.",
+    "Envíeselo a quien busca ideas para la tarde."
+   ],
+   "texto": "Tarde sin tablet, resuelta 🦒\n\nLa mesa jirafa proyecta un dibujo sobre la hoja y su hijo lo repasa con su lápiz. Trae discos con dibujos y se usa como mesita o en el piso.\n\nEnvíeselo a quien busca ideas para la tarde 💛",
+   "etiquetas": "#sinpantallas #actividadesparaniños #dibujoparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-09",
+   "hora": "19:30"
+  },
+  {
+   "id": "7-y-si-me-estafan",
+   "dia": "Domingo",
+   "tipo": "pregunta real",
+   "tema": "confianza",
+   "titular": "¿Es confiable?",
+   "mecanismo": "proofFirst: la duda más repetida, contestada con el proceso",
+   "voz_texto": [
+    "¿Y si me estafan?",
+    "Hace bien en preguntar.",
+    "Por eso, aquí nadie paga por adelantado.",
+    "Usted pide, y el paquete sale de la bodega.",
+    "Cruza la Sierra, baja a la Costa, y llega a su puerta en dos a tres días hábiles.",
+    "Recién ahí, con el paquete en sus manos, paga.",
+    "Y el envío es gratis, a todo el Ecuador."
+   ],
+   "texto": "La pregunta que más respetamos: «¿y si me estafan?» 📦\n\nAsí funciona:\n1️⃣ Usted pide. No paga nada todavía.\n2️⃣ El paquete sale de la bodega.\n3️⃣ Llega a su puerta en 2 a 3 días hábiles.\n4️⃣ Paga cuando lo recibe.\n\nEnvío gratis a todo el Ecuador 🇪🇨\n\n¿Le queda alguna duda? Pregunte 👇",
+   "etiquetas": "#pagocontraentrega #comprasegura #ecuador #enviogratis #tumarca",
+   "fecha": "2027-01-10",
+   "hora": "19:30"
+  }
+ ]
+}

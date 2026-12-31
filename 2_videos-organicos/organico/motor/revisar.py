@@ -24,7 +24,8 @@ def limpia(s):
 
 
 def guiones():
-    return {v["id"]: v for f in sorted((AQUI.parent / "guiones").glob("semana-*.json")) for v in json.loads(f.read_text(encoding="utf-8"))["videos"]}
+    g = AQUI.parent / "guiones"
+    return {v["id"]: v for f in [*sorted(g.glob("anteriores/*.json")), *sorted(g.glob("semana-*.json"))] for v in json.loads(f.read_text(encoding="utf-8"))["videos"]}
 
 
 def revisar(vid, guion, modelo):

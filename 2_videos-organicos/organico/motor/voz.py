@@ -28,8 +28,8 @@ COLA_S = 1.1           # tiempo del cierre después de la última palabra
 MUESTREO = 48000
 
 
-def cargar_videos():
-    for archivo in sorted(GUIONES.glob("semana-*.json")):
+def cargar_videos(carpeta=GUIONES):
+    for archivo in sorted(carpeta.glob("semana-*.json")):
         datos = json.loads(archivo.read_text(encoding="utf-8"))
         for video in datos["videos"]:
             yield {**video, "voz": video.get("voz", datos["voz"])}
@@ -125,6 +125,7 @@ def main():
         raise SystemExit(__doc__)
     motor = frase_silvara if "--silvara" in sys.argv else frase_edge
     elegidos = [v for v in cargar_videos() if sys.argv[1] in ("todos", v["id"])]
+    elegidos = elegidos or [v for v in cargar_videos(GUIONES / "anteriores") if sys.argv[1] == v["id"]]
     if not elegidos:
         raise SystemExit(f"No existe el guion {sys.argv[1]}")
     if motor is frase_silvara:

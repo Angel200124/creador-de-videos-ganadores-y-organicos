@@ -1,0 +1,199 @@
+{
+ "semana": 2,
+ "voz": "en-US-AvaMultilingualNeural",
+ "nota": "Cada video gira alrededor de un producto. 'voces' cambia la voz de una frase (número de línea desde 0). Después de cambiar un texto: python motor/voz.py <id> y python motor/hacer.py <id>.",
+ "videos": [
+  {
+   "id": "1-ocho-de-la-noche",
+   "dia": "Lunes",
+   "tipo": "humor + producto",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "8:00 p. m. «A dormir»",
+   "mecanismo": "IG3 momento reconocible, para enviar: la negociación de cada noche. La rutina se resuelve con las gomitas en el velador",
+   "voz_texto": [
+    "Ocho de la noche. A dormir.",
+    "Ocho y media. Ahora tienen superpoderes.",
+    "Nueve. Usted ya negoció, amenazó y rezó.",
+    "Mañana, pruebe así.",
+    "Pantallas apagadas, luz bajita, y todas las noches lo mismo.",
+    "En esa rutina entran estas gomitas de magnesio, sin azúcar.",
+    "Su etiqueta dice: apoyo para la calma y la relajación.",
+    "Envíeselo a la mamá que ahorita sigue negociando."
+   ],
+   "texto": "A las 8 los manda a dormir. A las 9 sigue negociando 😅\n\nLa rutina que puede probar mañana:\n🌙 Pantallas apagadas\n🌙 Luz bajita\n🌙 Lo mismo, a la misma hora, todas las noches\n\nEn ese momento entran las gomitas de magnesio Kids: 100 mg por porción, sin azúcar, desde los 2 años. Su etiqueta dice «apoyo para la calma y la relajación». Es un suplemento, no un medicamento.\n\nEnvíeselo a la mamá que ahorita sigue negociando 💛",
+   "etiquetas": "#rutinadenoche #mamasecuador #humordemamas #gomitasdemagnesio #tumarca",
+   "fecha": "2027-01-04",
+   "hora": "19:30"
+  },
+  {
+   "id": "2-no-le-de-esta-gomita",
+   "dia": "Martes",
+   "tipo": "lista para guardar",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "No le dé esta gomita a su hijo",
+   "mecanismo": "IG9 interrupción: el vendedor dice que NO se la dé. Se cumple con 3 cosas que se leen en la etiqueta. Para guardar",
+   "voz_texto": [
+    "No le dé esta gomita a su hijo.",
+    "No sin antes leer tres cosas.",
+    "Una: el azúcar. Esta tiene cero.",
+    "Dos: cuánto trae. Cien miligramos de magnesio por porción.",
+    "Tres: desde qué edad. Aquí, desde los dos años.",
+    "¿El frasco no lo dice claro? No lo compre.",
+    "Guárdelo, y voltee el frasco antes de comprar."
+   ],
+   "texto": "Antes de darle una gomita a su hijo, voltee el frasco.\n\n1️⃣ ¿Cuánta azúcar tiene?\n2️⃣ ¿Cuánto trae por porción?\n3️⃣ ¿Desde qué edad?\n\nLa nuestra: sin azúcar, 100 mg de magnesio por porción, desde los 2 años. Es un suplemento, no un medicamento.\n\nGuárdelo para su próxima compra 📌",
+   "etiquetas": "#mamasinformadas #leerlaetiqueta #gomitasparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-05",
+   "hora": "19:30"
+  },
+  {
+   "id": "3-hay-un-monstruo",
+   "dia": "Miércoles",
+   "tipo": "historia + producto",
+   "tema": "proyector astronauta",
+   "producto": "proyector",
+   "titular": "«Mami, hay un monstruo»",
+   "mecanismo": "IG9 suspenso y giro: el monstruo de la mesita es el proyector. Para enviar",
+   "voz_texto": [
+    "Mami, hay un monstruo.",
+    "¿Dónde, mi amor?",
+    "Ahí. Me está mirando.",
+    "Préndalo.",
+    "Era un astronauta, y le llena el techo de galaxias.",
+    "Se maneja con control remoto, sin levantarse de la cama.",
+    "Y apagar la luz pasa a ser la parte divertida.",
+    "Envíeselo a quien duerme con la luz prendida."
+   ],
+   "voces": {
+    "0": {
+     "voz": "es-MX-DaliaNeural",
+     "tono": "+70Hz",
+     "ritmo": "+4%"
+    },
+    "1": {
+     "voz": "es-CO-SalomeNeural",
+     "tono": "-4Hz",
+     "ritmo": "+4%"
+    },
+    "2": {
+     "voz": "es-MX-DaliaNeural",
+     "tono": "+70Hz",
+     "ritmo": "+4%"
+    }
+   },
+   "texto": "«Mami, hay un monstruo en la mesita» 👀\n\nEra él: el proyector astronauta. Llena el techo de galaxias de colores y se maneja con control remoto, sin levantarse de la cama.\n\nEnvíeselo a quien todavía duerme con la luz prendida 🌌",
+   "etiquetas": "#miedoalaoscuridad #cuartodeniños #proyectordeestrellas #mamasecuador #tumarca",
+   "fecha": "2027-01-06",
+   "hora": "19:30"
+  },
+  {
+   "id": "4-se-borra-sola",
+   "dia": "Jueves",
+   "tipo": "intriga + producto",
+   "tema": "cuaderno mágico",
+   "producto": "cuaderno",
+   "titular": "Esta letra se va a borrar sola",
+   "mecanismo": "IG9 pregunta abierta: hay que quedarse para ver borrarse la letra. Para enviar",
+   "voz_texto": [
+    "Esta letra se va a borrar sola.",
+    "No la pierda de vista.",
+    "Las letras vienen hundidas en el papel.",
+    "El lápiz sigue el camino, y la mano aprende la forma.",
+    "¿Y la tinta? Mire.",
+    "La misma hoja, otra vez. Y otra. Y otra.",
+    "Son cuatro cuadernos: letras, números, dibujo y sumas.",
+    "Envíeselo a quien tiene un hijo aprendiendo a escribir."
+   ],
+   "texto": "La letra se borra sola y la hoja queda lista otra vez ✍️\n\nCuaderno mágico: las letras vienen hundidas en el papel, el lápiz sigue el camino y la tinta desaparece. Son 4 cuadernos (letras, números, dibujo y sumas) con su lápiz. Desde los 3 años, según la caja.\n\nEn el video el borrado está acelerado.\n\nEnvíeselo a quien tiene un hijo aprendiendo a escribir 💛",
+   "etiquetas": "#aprenderaescribir #caligrafiaparaniños #tareasencasa #mamasecuador #tumarca",
+   "fecha": "2027-01-07",
+   "hora": "19:30"
+  },
+  {
+   "id": "5-no-se-dibujar",
+   "dia": "Viernes",
+   "tipo": "transformación",
+   "tema": "mesa jirafa",
+   "producto": "mesa-jirafa",
+   "titular": "«No sé dibujar»",
+   "mecanismo": "IG6 antes y después: del garabato al conejo. Cierra con pregunta fácil de contestar",
+   "voz_texto": [
+    "Mami, no sé dibujar.",
+    "¿Le ha dicho eso su hijo?",
+    "Prenda esta jirafa.",
+    "Proyecta el dibujo en la hoja, y él lo repasa con su lápiz.",
+    "Línea por línea, sin apuro.",
+    "Ahora, apague la jirafa.",
+    "El conejo se queda. Y lo dibujó su hijo.",
+    "Cambia el disco, y sale otro.",
+    "¿Qué le pediría dibujar primero?"
+   ],
+   "voces": {
+    "0": {
+     "voz": "es-CO-SalomeNeural",
+     "tono": "+85Hz",
+     "ritmo": "+2%"
+    }
+   },
+   "texto": "De «no sé dibujar» a «mami, mira lo que hice» 🦒\n\nLa mesa jirafa proyecta el dibujo sobre la hoja y su hijo lo repasa con su lápiz. Trae discos con más dibujos y se usa como mesita o en el piso.\n\n¿Qué le pediría dibujar primero? Cuéntenos abajo 👇",
+   "etiquetas": "#dibujoparaniños #sinpantallas #actividadesparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-08",
+   "hora": "19:30"
+  },
+  {
+   "id": "6-usted-no-sale",
+   "dia": "Sábado",
+   "tipo": "emoción + producto",
+   "tema": "cámara para niños",
+   "producto": "camara",
+   "titular": "Mamá, usted no sale en las fotos",
+   "mecanismo": "IG2 verdad que duele: mamá nunca sale porque ella toma las fotos. El video más fácil de enviar a otra mamá",
+   "voz_texto": [
+    "Mamá, usted no sale en ninguna foto.",
+    "Revise su celular.",
+    "El desayuno, la tarea, la hora de dormir. Están todos, menos usted.",
+    "Porque las fotos las toma usted.",
+    "Un día, préstele la cámara a su hija.",
+    "Esta es de su tamaño: toma fotos y videos, y los ve en su pantalla.",
+    "Y mire cómo la ve ella.",
+    "Envíeselo a la mamá que nunca sale."
+   ],
+   "texto": "Revise su galería: están todos, menos usted 🥹\n\nPorque las fotos las toma usted. Un día, préstele la cámara a su hija y mire cómo la ve ella.\n\nCámara digital para niños: del tamaño de sus manos, toma fotos y videos y los muestra en su propia pantalla.\n\nEnvíeselo a la mamá que nunca sale en las fotos 📸",
+   "etiquetas": "#mamareal #fotosenfamilia #camaraparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-09",
+   "hora": "19:30"
+  },
+  {
+   "id": "7-no-tengo-hambre",
+   "dia": "Domingo",
+   "tipo": "humor + producto",
+   "tema": "Kids Multi & Omegas",
+   "producto": "omegas",
+   "titular": "«No tengo hambre»",
+   "mecanismo": "IG3 contraste: energía para cinco deportes, cero ganas de desayunar. Ritmo de medio segundo por toma. Para comentar",
+   "voz_texto": [
+    "La bicicleta. El básquet. La natación. El karate. El fútbol.",
+    "¿Y el desayuno?",
+    "No tengo hambre.",
+    "¿Le suena conocido?",
+    "Estas gomitas acompañan el desayuno: multivitamínico, con omegas.",
+    "Cuatro al día. Y se las piden solitos.",
+    "No reemplazan la comida: la complementan.",
+    "Cuéntenos: ¿qué es lo único que come el suyo?"
+   ],
+   "voces": {
+    "2": {
+     "voz": "es-CO-SalomeNeural",
+     "tono": "+85Hz",
+     "ritmo": "+2%"
+    }
+   },
+   "texto": "Energía para cinco deportes. Para el desayuno, «no tengo hambre» 🙃\n\nKids Multi & Omegas: multivitamínico con omegas, en gomitas, para acompañar el desayuno. Siga la dosis de la etiqueta. Es un suplemento: no reemplaza la comida.\n\n¿Qué es lo único que come el suyo? Cuéntenos 👇",
+   "etiquetas": "#niñosquenocomen #desayunosparaniños #vitaminasparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-10",
+   "hora": "19:30"
+  }
+ ]
+}
