@@ -13,7 +13,7 @@ Todo lo que Claude Code necesita para crear videos verticales de venta en españ
 ## Instalar (Windows)
 Necesita [Claude Code](https://claude.com/claude-code), unos 5 GB libres e internet. Tarda de 15 a 40 minutos, según la conexión.
 
-1. Descargue: botón verde **Code → Download ZIP**, y descomprima en una carpeta fija, por ejemplo `C:\kit-videos`. O con Git: `git clone <dirección de este repositorio> C:\kit-videos`
+1. Descargue: botón verde **Code → Download ZIP**, y descomprima en una carpeta fija, por ejemplo `C:\kit-videos`. O con Git: `git clone https://github.com/Angel200124/creador-de-videos-ganadores-y-organicos.git C:\kit-videos`
 2. Doble clic en **`INSTALAR.cmd`**. Si dice que instaló un programa nuevo, cierre la ventana y ábralo otra vez.
 3. Abra Claude Code **en esa carpeta**.
 4. Copie el texto de [PROMPT-PARA-EL-CLAUDE-DE-MI-HERMANO.md](PROMPT-PARA-EL-CLAUDE-DE-MI-HERMANO.md) y péguelo.
