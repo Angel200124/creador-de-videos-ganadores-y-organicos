@@ -11,6 +11,7 @@ from urllib.parse import urlparse, parse_qs
 AQUI = pathlib.Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent            # 2_videos-organicos (para usar las fotos y letras de la web)
 FPS, SUB = 30, 8
+REINTENTOS = 5                       # cortes seguidos entre Chrome y este programa antes de rendirse
 COLGADO = 9                          # código de salida: Chrome dejó de responder, se puede repetir
 
 
@@ -123,22 +124,29 @@ def huella(vid, carpeta):
 
 
 def filmar(vid, carpeta, trozo=60):
-    """Dibuja por trozos de 2 s. Si se corta, al volver a correrlo sigue donde iba."""
+    """Dibuja por trozos de 2 s. Si se corta, repite ese trozo; si se cierra, al volver a correrlo sigue donde iba."""
+    from playwright.sync_api import Error as ErrorDeChrome
     dura = json.loads((carpeta / "tiempos.json").read_text(encoding="utf-8"))["dura"]; n = round(dura * FPS)
     dest = carpeta / ("trozos-" + huella(vid, carpeta)); dest.mkdir(exist_ok=True)
     partes = [(a, min(n, a + trozo), dest / f"{a:05d}.mp4") for a in range(0, n, trozo)]
-    t0 = time.time()
+    t0 = time.time(); cortes = 0
     while faltan := [p for p in partes if not p[2].exists()]:
         esperar_memoria()
         pag, cerrar, avisos = abrir(vid)
         (carpeta / "sonidos.json").write_text(json.dumps(pag.evaluate("info"), ensure_ascii=False), encoding="utf-8")
-        for a, b, f in faltan:
-            tmp = f.with_suffix(".tmp.mp4"); Servidor.ffmpeg = codificador(tmp)
-            pag.evaluate("([a,b,s])=>filmar(a,b,s)", [a, b, SUB])
-            Servidor.ffmpeg.stdin.close()
-            if Servidor.ffmpeg.wait():
-                sys.exit("ffmpeg falló")
-            tmp.replace(f); print(f"{vid} {b}/{n} cuadros, {time.time() - t0:.0f} s", flush=True)
+        try:
+            for a, b, f in faltan:
+                tmp = f.with_suffix(".tmp.mp4"); Servidor.ffmpeg = codificador(tmp)
+                pag.evaluate("([a,b,s])=>filmar(a,b,s)", [a, b, SUB])
+                Servidor.ffmpeg.stdin.close()
+                if Servidor.ffmpeg.wait():
+                    sys.exit("ffmpeg falló")
+                tmp.replace(f); cortes = 0; print(f"{vid} {b}/{n} cuadros, {time.time() - t0:.0f} s", flush=True)
+        except ErrorDeChrome as e:
+            cortes += 1; Servidor.ffmpeg.kill(); Servidor.ffmpeg.wait()
+            if cortes >= REINTENTOS:
+                raise
+            print(f"{vid}: se cortó en el cuadro {a} ({str(e).splitlines()[0]}). Repito ese trozo.", flush=True)
         cerrar()
         if avisos:
             print("avisos:", list(dict.fromkeys(avisos))[:4])

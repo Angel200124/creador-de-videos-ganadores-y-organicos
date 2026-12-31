@@ -16,7 +16,7 @@ Videos que se ganan las vistas sin pagar. Se dibujan y montan **por código en e
 ## Qué hay
 | Carpeta | Contenido |
 |---|---|
-| `organico/motor/videos/` | 22 escenas hechas, para copiar técnicas |
+| `organico/motor/videos/` | 22 escenas hechas, para copiar técnicas. Los guiones de 8 están en `guiones/semana-2.json` y los de las otras 14 en `guiones/anteriores/` |
 | `organico/motor/lib/` | `real.js` (fotos y clips), `casa.js` (casa 3D), `palitos.js`, `papel.js`, `nucleo.js` |
 | `organico/motor/material/` | 12 fotos y 18 clips **de ejemplo** hechos con IA |
 | `organico/motor/sonido.py` | música y efectos propios |

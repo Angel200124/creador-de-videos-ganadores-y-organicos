@@ -23,7 +23,7 @@ Si Windows muestra «Windows protegió su PC», es porque el archivo viene de in
 
 **Mac o Linux:** `python3 instalar.py --conectores` instala las skills y el motor, pero hay que poner los programas a mano y `capcut-videos` no está probada ahí.
 
-**Comprobar:** `python instalar.py --revisar` dice qué está listo y qué falta. **Actualizar:** `git pull` y otra vez `INSTALAR.cmd`.
+**Comprobar:** `python instalar.py --revisar` dice qué está listo y qué falta. **Actualizar** (si lo bajó con Git): `git stash`, `git pull`, `git stash pop` y otra vez `INSTALAR.cmd`; así conserva su marca. O pídale a Claude: «actualiza el kit sin perder mi marca».
 
 El instalador no borra sus skills: si había una con el mismo nombre, guarda la anterior en `~/.claude/respaldo-skills-kit/`.
 
@@ -50,7 +50,7 @@ Se puede empezar en **US$ 0** aparte de Claude: celular, ~50 créditos diarios d
 | «python no se reconoce» | Cierre todo, abra `INSTALAR.cmd` otra vez. Si sigue, instale Python 3.12 marcando «Add to PATH» |
 | Claude no ve las skills | Cierre y abra Claude. Compruebe con `python instalar.py --revisar` |
 | Voz con error 403 | `python -m pip install -U edge-tts` |
-| «Failed to fetch» al renderizar | Repita el comando: sigue donde quedó |
+| Un video orgánico se corta a la mitad | El programa repite solo el trozo. Si se cerró, repita el comando: sigue donde quedó |
 | CapCut no muestra el proyecto | CapCut debía estar cerrado al crearlo. Ciérrelo, repita y ábralo |
 | `rea-video` no arranca | Es opcional: `python instalar.py --completo` (~420 MB) |
 

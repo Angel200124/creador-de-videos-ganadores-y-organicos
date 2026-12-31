@@ -45,7 +45,7 @@ Grabar con las skills de arriba es lento y no sigue la voz; se copió su estilo 
    - `lib/nucleo.js`: escenas dibujadas en 3D.
    - Material: `motor/material/fotos` (12, con `-prof.jpg`) y `motor/material/clips` (18). Foto nueva: `python motor/profundidad.py <modelo.onnx> motor/material/fotos nombre=ruta` (Depth Anything V2 small, onnx).
    - Música en `sonido.py`: cuna, reloj, espacio, madera, limpio, juego, andes, piano, misterio, pop, tarde. `ambiente` pone el sonido real del clip (solo si nadie habla en él).
-   - `python motor/hacer.py <id> --hoja 24` previa; `--cuadro 1.2,5` cuadros; sin opciones, video final (unos 2 min, reanudable). Si falla con "Failed to fetch", repetir: sigue donde quedó.
+   - `python motor/hacer.py <id> --hoja 24` previa; `--cuadro 1.2,5` cuadros; sin opciones, video final (unos 2 min, reanudable). Si se corta la conexión con Chrome, repite solo ese trozo; si se cierra del todo, volver a correrlo: sigue donde quedó. Si falta la voz, la crea con la gratuita.
    - No editar `lib/` con un render en marcha: invalida los trozos.
 4. **Revisión:** ver la hoja de contactos (textos sin tapar caras ni sellos de la etiqueta, bordes dobles por exceso de `dol`), luego `python motor/revisar.py --entregar <id>…` (formato, volumen, voz contra guion, cuadros congelados) que copia a `listos-para-subir`. Zona segura: 250 px arriba, 320 abajo, 120 a la derecha. El producto siempre igual al real. El usuario aprueba en `ABRIR PANEL.cmd`.
 5. **Seguir.** Reponer `guiones/ideas-siguientes.json`. La rutina de noche está en `rutina/piloto-noche.md`; no encenderla sin su sí.

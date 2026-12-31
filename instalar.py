@@ -124,10 +124,29 @@ def quitar_enlace(p):
     p.unlink() if p.is_symlink() else os.rmdir(p)
 
 
+def insistir(accion, *args):
+    """El antivirus o el indexador de Windows ocupan un archivo recién copiado unos instantes: esperar y repetir."""
+    for espera in (0.3, 1, 2, 4, None):
+        try:
+            return accion(*args)
+        except PermissionError:
+            if espera is None:
+                raise
+            time.sleep(espera)
+
+
+def borrar(carpeta):
+    try:
+        if carpeta.exists():
+            insistir(shutil.rmtree, carpeta)
+    except OSError:
+        print(f"  (quedó una carpeta temporal que puede borrar: {carpeta})")
+
+
 def respaldar(destino):
     carpeta = CLAUDE / "respaldo-skills-kit" / time.strftime("%Y-%m-%d_%H%M%S")
     carpeta.mkdir(parents=True, exist_ok=True)
-    shutil.move(str(destino), str(carpeta / destino.name))
+    insistir(os.rename, destino, carpeta / destino.name)
     print(f"  la anterior «{destino.name}» quedó en {carpeta}")
 
 
@@ -169,8 +188,7 @@ def paso_skills():
     SKILLS.mkdir(parents=True, exist_ok=True)
     fichas, nuevas = sorted(KIT.glob("*/skills/*/SKILL.md")), 0
     for origen in (f.parent for f in fichas):
-        temporal = SKILLS.parent / f".kit-{origen.name}"
-        shutil.rmtree(temporal, ignore_errors=True)
+        temporal = SKILLS.parent / f".kit-{os.getpid()}-{origen.name}"
         shutil.copytree(origen, temporal, ignore=shutil.ignore_patterns("__pycache__"))
         for archivo in (a for a in temporal.rglob("*") if a.suffix in (".md", ".py")):
             texto = archivo.read_text(encoding="utf-8")
@@ -181,10 +199,10 @@ def paso_skills():
             quitar_enlace(destino)
         elif destino.exists():
             if iguales(temporal, destino):
-                shutil.rmtree(temporal)
+                borrar(temporal)
                 continue
             respaldar(destino)
-        shutil.move(str(temporal), str(destino))
+        insistir(os.rename, temporal, destino)
         nuevas += 1
     ok(f"{len(fichas)} skills en {SKILLS} ({nuevas} nuevas o cambiadas)")
 
