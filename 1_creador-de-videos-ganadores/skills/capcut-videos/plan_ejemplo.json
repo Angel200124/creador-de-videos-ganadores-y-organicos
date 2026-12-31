@@ -1,0 +1,129 @@
+{
+ "proyecto": "CLAUDE ejemplo",
+ "nota": "Plan de ejemplo: 11 cortes de ~1 s, gancho, etiqueta, promo, cierre, logo y música bajo la voz. Cambie todas las rutas: valen absolutas o relativas a este archivo.",
+ "lienzo": {
+  "ancho": 1080,
+  "alto": 1920
+ },
+ "efectos": "capcut",
+ "videos": [
+  {
+   "archivo": "clips/01-primer-plano-a.mp4",
+   "inicio": 0.5,
+   "duracion": 1.0
+  },
+  {
+   "archivo": "clips/02-primer-plano-b.mp4",
+   "inicio": 1.0,
+   "duracion": 1.0
+  },
+  {
+   "archivo": "clips/03-plano-medio.mp4",
+   "inicio": 0.2,
+   "duracion": 1.2,
+   "transicion": "Pull_in",
+   "transicion_s": 0.3
+  },
+  {
+   "archivo": "clips/04-muestra-el-frasco.mp4",
+   "inicio": 0.5,
+   "duracion": 1.2
+  },
+  {
+   "archivo": "clips/05-frasco-en-escritorio.mp4",
+   "inicio": 0.5,
+   "duracion": 1.0
+  },
+  {
+   "archivo": "clips/06-frasco-con-vitaminas.mp4",
+   "inicio": 0.5,
+   "duracion": 1.2
+  },
+  {
+   "archivo": "clips/01-primer-plano-a.mp4",
+   "inicio": 2.5,
+   "duracion": 1.4
+  },
+  {
+   "archivo": "clips/02-primer-plano-b.mp4",
+   "inicio": 4.0,
+   "duracion": 1.0
+  },
+  {
+   "archivo": "clips/04-muestra-el-frasco.mp4",
+   "inicio": 3.0,
+   "duracion": 1.2
+  },
+  {
+   "archivo": "clips/06-frasco-con-vitaminas.mp4",
+   "inicio": 3.0,
+   "duracion": 1.2
+  },
+  {
+   "archivo": "clips/05-frasco-en-escritorio.mp4",
+   "inicio": 4.0,
+   "duracion": 3.6
+  }
+ ],
+ "audios": [
+  {
+   "archivo": "audio/voz.mp3",
+   "pista": "voz",
+   "en": 0,
+   "inicio": 0,
+   "fin": 15.0,
+   "volumen": 1.0,
+   "fade_out_s": 0.3
+  },
+  {
+   "archivo": "audio/musica.mp3",
+   "pista": "musica",
+   "en": 0,
+   "inicio": 0,
+   "fin": 15.0,
+   "volumen_db": -20,
+   "fade_in_s": 0.5,
+   "fade_out_s": 1.0
+  }
+ ],
+ "textos": [
+  {
+   "texto": "¿TU HIJO NO COME NADA?",
+   "estilo": "gancho",
+   "en": 0.0,
+   "fin": 2.2
+  },
+  {
+   "texto": "OMEGA 3 · VITAMINAS · ZINC",
+   "estilo": "etiqueta",
+   "en": 4.4,
+   "fin": 6.6
+  },
+  {
+   "texto": "ENVÍO GRATIS",
+   "estilo": "precio",
+   "en": 9.0,
+   "fin": 11.4
+  },
+  {
+   "texto": "Pídelo por WhatsApp: envío gratis y pagas al recibir",
+   "estilo": "cierre",
+   "en": 12.0,
+   "fin": 15.0
+  }
+ ],
+ "subtitulos": {
+  "archivo": "palabras.json",
+  "palabras_por_bloque": 2,
+  "resaltar": [
+   "gratis",
+   "omega",
+   "niños"
+  ],
+  "hasta_s": 12.0
+ },
+ "logo": {
+  "archivo": "logo.png",
+  "cierre_desde": 12.0
+ }
+}

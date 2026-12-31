@@ -1,0 +1,21 @@
+# claves y datos propios
+.env
+/MARCA.md
+/mi-marca/*
+!/mi-marca/LEEME.md
+/productos/
+/trabajos/
+/.marca-actual.json
+# se vuelve a crear solo
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+build/
+*.onnx
+2_videos-organicos/organico/motor/salida/
+2_videos-organicos/organico/motor/material/clips/*/
+2_videos-organicos/organico/listos-para-subir/
+2_videos-organicos/organico/panel/estado.json
+1_creador-de-videos-ganadores/herramientas/ejemplo/clips/
+1_creador-de-videos-ganadores/herramientas/ejemplo/voz*

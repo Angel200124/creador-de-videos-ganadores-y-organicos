@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contenido de TU MARCA</title>
+<style>
+@font-face{font-family:Gabarito;src:url(/letra/gabarito-latin.woff2);font-weight:400 900}
+@font-face{font-family:Figtree;src:url(/letra/figtree-latin.woff2);font-weight:300 900}
+:root{--noche:#0B1233;--tinta:#0F1A4A;--azul:#1C2E7E;--plata:#E9EDF3;--plata2:#D5DCE7;--maiz:#FFC83D;--fram:#B3203A;--verde:#1E7F6D;--suave:#55608A}
+*{box-sizing:border-box;margin:0}body{font:500 16px/1.5 Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--plata);min-height:100vh}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+header{background:var(--noche);color:#fff;padding:20px 28px 0}.fila{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+h1{font:700 26px/1.1 Gabarito}h2{font:700 30px/1.15 Gabarito;text-wrap:balance}h3{font:700 18px/1.2 Gabarito}
+#cuenta{color:#B9C4EA}#sem{margin-left:auto;background:#1a2558;color:#fff;border:0;border-radius:8px;padding:6px 10px}
+nav{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));gap:6px;margin-top:18px;overflow-x:auto;padding:3px 3px 0}
+nav button{background:#16205099;color:#C5CFF2;text-align:left;padding:12px 14px 14px;border-radius:12px 12px 0 0;min-height:86px;display:flex;flex-direction:column;gap:2px}
+nav button:hover{background:#1d2a68}nav button[aria-current=true]{background:var(--plata);color:var(--tinta)}
+nav b{font:700 16px Gabarito}nav span{font-size:14px;line-height:1.25}nav i{font-style:normal;font-size:13px;font-weight:700;margin-top:auto}
+.e-aprobado i{color:#5FD6B8}.e-cambio i{color:#FF9DB0}.e-publicado i{color:var(--maiz)}nav button[aria-current=true].e-aprobado i{color:var(--verde)}nav button[aria-current=true].e-cambio i{color:var(--fram)}nav button[aria-current=true].e-publicado i{color:#8a6100}
+main{display:grid;grid-template-columns:minmax(260px,372px) minmax(0,1fr);gap:40px;max-width:1120px;margin:0 auto;padding:32px 28px 60px;align-items:start}
+video,.falta{width:100%;max-width:calc((100vh - 220px)*.5625);min-width:240px;margin:0 auto;aspect-ratio:9/16;border-radius:22px;background:var(--noche);display:block;box-shadow:0 18px 44px -18px #0b123388}.falta{color:#C5CFF2;display:grid;place-items:center;text-align:center;padding:30px}
+.que{color:var(--suave);margin-bottom:4px}.dice{margin:14px 0 26px;max-width:62ch}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}.b{border-radius:12px;padding:12px 18px;font-weight:700;min-height:48px;background:#fff;color:var(--tinta);text-decoration:none;display:inline-flex;align-items:center}
+.b:hover{background:#F7F9FD}.si{background:var(--verde);color:#fff}.si:hover{background:#17695a}.no{color:var(--fram)}
+.b[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--tinta)}
+#nota{display:block;width:100%;border:0;border-radius:12px;padding:12px 14px;min-height:84px;margin-bottom:14px;background:#fff}
+section.p{border-top:1px solid var(--plata2);padding:22px 0}section.p h3{margin-bottom:10px}
+pre{font:500 15.5px/1.5 Figtree;white-space:pre-wrap;background:#fff;border-radius:14px;padding:16px 18px;margin-bottom:12px;max-width:66ch}
+label{font-weight:700;display:inline-flex;flex-direction:column;gap:4px}input{border:0;border-radius:10px;padding:10px 12px;min-height:46px;background:#fff}
+#aviso{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--noche);color:#fff;padding:12px 20px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}#aviso.ver{opacity:1}
+#ideas{max-width:1120px;margin:0 auto;padding:0 28px 60px}#ideas ol{padding-left:22px;display:grid;gap:12px;margin-top:12px;max-width:80ch}#ideas small{color:var(--suave);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:26px;padding:22px 16px}header{padding:16px 14px 0}video,.falta{max-width:min(360px,100%);margin:auto}#ideas{padding:0 16px 40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="fila"><h1>Contenido de TU MARCA</h1><span id="cuenta"></span><select id="sem" aria-label="Semana" hidden></select></div><nav id="dias" aria-label="Días de la semana"></nav></header>
+<main id="cuerpo" hidden>
+ <div><video id="v" controls playsinline preload="auto"></video><div class="falta" id="falta" hidden>Este video todavía no está listo.</div></div>
+ <div><p class="que" id="que"></p><h2 id="titular"></h2><p class="dice" id="dice"></p>
+  <div class="acciones"><button class="b si" id="ok">Aprobar</button><button class="b no" id="cambio">Pedir un cambio</button><button class="b" id="pub">Ya lo programé</button></div>
+  <div id="zona" hidden><label for="nota">¿Qué le cambio?</label><textarea id="nota" maxlength="600"></textarea><button class="b" id="guardaNota">Guardar el pedido</button></div>
+  <section class="p"><h3>Texto de la publicación</h3><pre id="texto"></pre><button class="b" id="copia">Copiar texto y etiquetas</button></section>
+  <section class="p"><h3>Cuándo sale</h3><div class="acciones"><label>Día<input type="date" id="fecha"></label><label>Hora<input type="time" id="hora"></label></div></section>
+  <section class="p"><h3>Programarlo, gratis</h3><div class="acciones"><button class="b" id="carpeta">Ver el archivo</button><a class="b" target="_blank" rel="noopener" href="https://business.facebook.com/latest/content_calendar">Meta Business Suite</a><a class="b" target="_blank" rel="noopener" href="https://www.tiktok.com/tiktokstudio/upload">TikTok Studio</a></div><p class="que">Este panel no publica nada. Usted sube el video, pega el texto y elige la fecha.</p></section>
+ </div></main>
+<div id="ideas" hidden><h2>Ideas para los siguientes</h2><ol id="lista"></ol></div><div id="aviso" role="status"></div>
+<script>
+const $=i=>document.getElementById(i),E={pendiente:'Por revisar',aprobado:'Aprobado',cambio:'Con cambio pedido',publicado:'Programado'};let D,S=0,V=0,reloj;
+const avisa=t=>{$('aviso').textContent=t;$('aviso').classList.add('ver');clearTimeout(reloj);reloj=setTimeout(()=>$('aviso').classList.remove('ver'),2200)};
+const vids=()=>D.semanas[S].videos,act=()=>vids()[V];
+function dias(){const n=vids().filter(v=>v.estado==='aprobado'||v.estado==='publicado').length;$('cuenta').textContent=`${n} de ${vids().length} aprobados`;$('dias').replaceChildren(...vids().map((v,i)=>{const b=document.createElement('button');b.className='e-'+(v.estado||'pendiente');b.setAttribute('aria-current',i===V);const t=document.createElement('b'),s=document.createElement('span'),e=document.createElement('i');t.textContent=v.dia;s.textContent=v.titular;e.textContent=E[v.estado||'pendiente'];b.append(t,s,e);b.onclick=()=>{V=i;pinta()};return b}))}
+function pinta(){dias();const v=act();$('cuerpo').hidden=false;$('v').hidden=!v.video;$('falta').hidden=v.video;const u=`/video/${v.id}.mp4#t=0.03`;if(v.video&&!$('v').src.endsWith(u))$('v').src=u;if(!v.video)$('v').removeAttribute('src');$('que').textContent=v.tipo[0].toUpperCase()+v.tipo.slice(1);$('titular').textContent=v.titular;$('dice').textContent=v.voz_texto.join(' ');$('texto').textContent=v.texto+'\n\n'+v.etiquetas;$('fecha').value=v.fecha||'';$('hora').value=v.hora||'';$('nota').value=v.nota||'';$('zona').hidden=v.estado!=='cambio';for(const[b,e]of[['ok','aprobado'],['cambio','cambio'],['pub','publicado']])$(b).setAttribute('aria-pressed',v.estado===e)}
+async function guarda(estado,m){const v=act();const r=await fetch('/api/estado',{method:'POST',body:JSON.stringify({id:v.id,estado:estado||v.estado||'pendiente',nota:$('nota').value,fecha:$('fecha').value,hora:$('hora').value})});if(!r.ok)return avisa('No se guardó. Inténtelo otra vez.');Object.assign(v,await r.json());pinta();avisa(m)}
+$('ok').onclick=()=>guarda('aprobado','Aprobado');$('pub').onclick=()=>guarda('publicado','Marcado como programado');$('cambio').onclick=()=>{$('zona').hidden=false;$('nota').focus()};$('guardaNota').onclick=()=>$('nota').value.trim()?guarda('cambio','Pedido guardado'):avisa('Escriba qué quiere cambiar');$('fecha').onchange=$('hora').onchange=()=>guarda(null,'Fecha guardada');
+$('copia').onclick=async()=>{try{await navigator.clipboard.writeText($('texto').textContent);avisa('Texto copiado')}catch{avisa('No se pudo copiar: selecciónelo a mano')}};$('carpeta').onclick=()=>fetch('/api/carpeta',{method:'POST',body:JSON.stringify({id:act().video?act().id:''})});
+$('sem').onchange=()=>{S=+$('sem').value;V=0;pinta()};
+fetch('/api/semanas').then(r=>r.json()).then(d=>{D=d;if(d.semanas.length>1){$('sem').hidden=false;d.semanas.forEach((s,i)=>$('sem').add(new Option('Semana '+s.semana,i)));}pinta();if(d.ideas.length){$('ideas').hidden=false;$('lista').replaceChildren(...d.ideas.map(x=>{const l=document.createElement('li'),b=document.createElement('b'),s=document.createElement('small');b.textContent=x.gancho;s.textContent=x.por_que;l.append(b,document.createElement('br'),s);return l}))}}).catch(()=>avisa('El panel no responde. Vuelva a abrir ABRIR PANEL.'));
+</script></body></html>

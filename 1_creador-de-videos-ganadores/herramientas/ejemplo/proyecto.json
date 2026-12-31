@@ -1,0 +1,31 @@
+{
+ "_nota": "Copie esta carpeta a trabajos/<producto>/<video>/ y cambie todo. Los clips de aquí son de prueba: los crea crear_prueba.py.",
+ "voz": "voz.mp3",
+ "palabras": "voz-palabras.json",
+ "clips": "clips",
+ "musica": null,
+ "legal": "",
+ "colores": {"tarjeta_fondo": "#FFF6F0", "tarjeta_texto": "#1F3A8A", "cierre_fondo": "#1F3A8A", "cierre_texto": "#FFFFFF", "resaltado": "#FFE14D"},
+ "cortes": [
+  {"clip": "a", "desde": 0.2, "en": 0, "zoom": [1.0, 1.08], "nota": "gancho: el dolor en movimiento"},
+  {"clip": "b", "desde": 0.0, "en": "@tarea", "zoom": [1.08, 1.16]},
+  {"clip": "c", "desde": 0.0, "en": "@cuaderno", "zoom": [1.0, 1.06], "nota": "entra el producto"},
+  {"clip": "a", "desde": 3.0, "en": "@borra", "zoom": [1.2, 1.3], "centro": [0.5, 0.3]},
+  {"clip": "b", "desde": 3.0, "en": "@practicar"},
+  {"clip": "c", "desde": 2.5, "en": "@pluma"},
+  {"clip": "a", "desde": 0.0, "en": "@Pídalo", "nota": "cierre"}
+ ],
+ "tarjetas": [
+  {"texto": ["¿Pelea con", "la tarea? 😩"], "en": 0, "hasta": "@cuaderno-0.1", "y": 360, "tam": 74},
+  {"texto": "✅ Se borra sola", "en": "@borra", "hasta": "@Pídalo", "y": 320, "tam": 62},
+  {"texto": "✅ Pluma y guía", "en": "@pluma", "hasta": "@Pídalo", "y": 440, "tam": 62}
+ ],
+ "efectos": [
+  {"archivo": "whoosh-1.wav", "en": "@cuaderno-0.1", "volumen": 0.35},
+  {"archivo": "pop-1.wav", "en": "@borra", "volumen": 0.45},
+  {"archivo": "pop-1.wav", "en": "@pluma", "volumen": 0.45},
+  {"archivo": "kaching-1.wav", "en": "@gratis", "volumen": 0.3}
+ ],
+ "cierre": {"en": "@Pídalo", "precio": "1 × $00  ·  2 × $00", "linea": "Envío GRATIS · Paga al recibir", "precio_en": "@WhatsApp"},
+ "salida": "build/anuncio.mp4"
+}

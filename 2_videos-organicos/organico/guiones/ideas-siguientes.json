@@ -1,0 +1,47 @@
+{
+ "_nota": "Ideas propuestas, sin guion todavía. Cada una gira alrededor de un producto de la tienda (regla fija). Las vistas de YouTube son del 28 dic 2026.",
+ "ideas": [
+  {
+   "gancho": "Le presté la cámara a mi hija. Esto fue lo que vio.",
+   "tipo": "producto",
+   "producto": "camara",
+   "por_que": "Una cámara diminuta hizo 2 millones de vistas. Aquí el video es la vista de la niña: zapatos, el perro, la mano de mamá, su risa. Formato: la voz de la hija abre."
+  },
+  {
+   "gancho": "Agarra mal el lápiz: mire dónde pone el pulgar",
+   "tipo": "valor",
+   "producto": "cuaderno",
+   "por_que": "El agarre rosado del cuaderno mágico muestra dónde van los dedos. Se guarda para practicar en casa. Confirmar la postura con una fuente antes de escribirlo."
+  },
+  {
+   "gancho": "¿Tienen melatonina? Le leo la etiqueta completa.",
+   "tipo": "duda",
+   "producto": "gomitas",
+   "por_que": "Es la duda que más repiten los clientes. Se responde con el frasco en la mano y la etiqueta en primer plano. Formato: lista con números vacíos que se llena."
+  },
+  {
+   "gancho": "Omegas para niños: voltee el frasco conmigo",
+   "tipo": "duda",
+   "producto": "omegas",
+   "por_que": "Mismo formato de la lista para guardar. Se dice todo, también que contiene azúcar y pescado: decirlo primero da confianza. Formato: respuestas tapadas."
+  },
+  {
+   "gancho": "Apagón en casa. Y nadie lloró.",
+   "tipo": "producto",
+   "producto": "proyector",
+   "por_que": "Situación que todos en Ecuador conocen. Confirmar antes si el proyector funciona con batería externa; si no, se cambia a noche de lluvia."
+  },
+  {
+   "gancho": "Domingo sin pantallas: qué hicimos con una jirafa",
+   "tipo": "producto",
+   "producto": "jirafa",
+   "por_que": "Una tarde contada en 20 segundos: del «me aburro» a la pared llena de dibujos. Fácil de enviar a otra mamá. Formato: «Esto es para la mamá que…»."
+  },
+  {
+   "gancho": "¿Desde qué edad? Se lo digo producto por producto",
+   "tipo": "duda",
+   "producto": "varios",
+   "por_que": "Muestra los seis productos en un solo video. Solo se usan edades que estén en la caja o en la etiqueta. Formato: respuestas tapadas, un producto por fila."
+  }
+ ]
+}

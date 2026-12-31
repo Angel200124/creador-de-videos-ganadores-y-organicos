@@ -1,0 +1,229 @@
+{
+ "semana": 2,
+ "voz": "en-US-AvaMultilingualNeural",
+ "nota": "Cada video gira alrededor de un producto. 'voces' cambia la voz de una frase (número de línea desde 0). Después de cambiar un texto: python motor/voz.py <id> y python motor/hacer.py <id>. Orden: dolor en vivo, lo que ya intentó, el producto, un solo llamado.",
+ "videos": [
+  {
+   "id": "1-no-se-quiere-dormir",
+   "dia": "Lunes",
+   "tipo": "dolor + producto",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "8:30 pijama. 10:04… fresco",
+   "mecanismo": "Dolor 1 del banco: acostarlo toma más de una hora. La pelea se cuenta como un videojuego de casa y se resuelve con la rutina y el frasco real",
+   "voz_texto": [
+    "Ocho y media, pijama puesta.",
+    "Nueve y cuarto: agua, baño, otro cuento.",
+    "Diez y cuatro… y él, fresco.",
+    "Ya apagó la tele. Ya le dio leche tibia. Ya se durmió usted primero.",
+    "Sume esto a la rutina de la noche:",
+    "gomitas de magnesio, sin azúcar, desde los dos años.",
+    "Es un suplemento, no un medicamento.",
+    "¿A qué hora se duerme el suyo? Escríbalo abajo."
+   ],
+   "texto": "8:30 pijama. 9:15 agua, baño, otro cuento. 10:04… y él, fresco 😅\n\nSi en su casa la noche es así, sume algo a la rutina: gomitas de magnesio, sin azúcar, desde los 2 años. La etiqueta dice: apoyo para la calma y la relajación. Es un suplemento, no un medicamento.\n\n¿A qué hora se duerme el suyo? Escríbalo abajo 👇",
+   "etiquetas": "#horadedormir #rutinadenoche #mamasecuador #papasprimerizos #tumarca",
+   "fecha": "2027-01-04",
+   "hora": "19:30"
+  },
+  {
+   "id": "2-quien-se-durmio-primero",
+   "dia": "Martes",
+   "tipo": "humor + producto",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "Adivine quién se durmió primero",
+   "voz": "es-EC-LuisNeural",
+   "mecanismo": "Dolor 4 del banco: usted termina más cansado que él. Muñecos de palitos y, después, qué leer en el frasco antes de comprar",
+   "voz_texto": [
+    "Adivine quién se durmió primero.",
+    "Primer cuento. Segundo cuento.",
+    "Al tercero, el que roncó fue usted.",
+    "Papi, ¿vamos a jugar?",
+    "¿Va a darle una gomita para la noche? Lea tres cosas.",
+    "El azúcar: esta tiene cero.",
+    "El magnesio: cien miligramos por porción.",
+    "Y la edad: desde los dos años.",
+    "Si el frasco no lo dice claro, no lo compre.",
+    "Etiquete al que siempre se duerme primero."
+   ],
+   "voces": {
+    "3": {
+     "voz": "es-EC-AndreaNeural",
+     "tono": "+60Hz",
+     "ritmo": "-4%"
+    }
+   },
+   "texto": "Primer cuento. Segundo cuento. Al tercero, el que roncó fue usted 😴\n\nY si está pensando en una gomita para la rutina de la noche, lea tres cosas en el frasco:\n✅ Azúcar: cero\n✅ Magnesio: 100 mg por porción\n✅ Edad: desde los 2 años\n\nEs un suplemento, no un medicamento.\n\nEtiquete al que siempre se duerme primero 👇",
+   "etiquetas": "#humordepapas #horadedormir #magnesioparaniños #papasecuador #tumarca",
+   "fecha": "2027-01-05",
+   "hora": "19:30",
+   "pausas": {
+    "0": 0.35,
+    "2": 0.7,
+    "3": 0.5
+   }
+  },
+  {
+   "id": "3-algo-en-el-closet",
+   "dia": "Miércoles",
+   "tipo": "historia + producto",
+   "tema": "proyector astronauta",
+   "producto": "proyector",
+   "titular": "«Papá, hay algo en el clóset»",
+   "mecanismo": "Dolor 6 del banco: miedo a la oscuridad. Cuento de papel que se abre; lo del clóset era una chaqueta y el cuarto cambia con el proyector",
+   "voz_texto": [
+    "Papá, hay algo en el clóset.",
+    "Es tu chaqueta, mi amor.",
+    "Ya revisó el clóset. Debajo de la cama. Y detrás de la puerta. Dos veces.",
+    "Esta noche, cámbiele lo que mira.",
+    "Un astronauta que le llena el techo de galaxias.",
+    "Se maneja con control remoto, sin levantarse de la cama.",
+    "Y apagar la luz pasa a ser la parte divertida.",
+    "Envíeselo a quien todavía revisa el clóset."
+   ],
+   "voces": {
+    "0": {
+     "voz": "es-MX-DaliaNeural",
+     "tono": "+70Hz",
+     "ritmo": "+4%"
+    },
+    "1": {
+     "voz": "es-CO-GonzaloNeural",
+     "tono": "-4Hz",
+     "ritmo": "+2%"
+    }
+   },
+   "texto": "«Papá, hay algo en el clóset» 👀\n\nEra la chaqueta. Pero igual le tocó revisar debajo de la cama, detrás de la puerta… y otra vez el clóset.\n\nEsta noche cámbiele lo que mira: el proyector astronauta llena el techo de galaxias y se maneja con control remoto, sin levantarse de la cama 🌌\n\nEnvíeselo a quien todavía revisa el clóset.",
+   "etiquetas": "#miedoalaoscuridad #cuartodeniños #proyectordeestrellas #papasecuador #tumarca",
+   "fecha": "2027-01-06",
+   "hora": "19:30"
+  },
+  {
+   "id": "4-una-hora-tres-letras",
+   "dia": "Jueves",
+   "tipo": "dolor + demostración",
+   "tema": "cuaderno mágico",
+   "producto": "cuaderno",
+   "titular": "Una hora sentados. Tres letras",
+   "mecanismo": "Dolores 13 y 14 del banco: no quiere hacer planas y rompe la hoja de tanto borrar. Dibujo a línea que se arruga y da paso a la tinta que se borra sola",
+   "voz_texto": [
+    "Una hora sentados. Tres letras escritas.",
+    "Ya borró. Ya rompió la hoja. Ya lloraron los dos.",
+    "Pruebe con una hoja que se deja repetir.",
+    "Las letras vienen hundidas en el papel, y el lápiz sigue el camino.",
+    "¿Y la tinta? Mire.",
+    "Se borra sola. La misma hoja, otra vez. Y otra.",
+    "Son cuatro cuadernos: letras, números, dibujo y sumas.",
+    "¿Qué letra le cuesta más al suyo?"
+   ],
+   "texto": "Una hora sentados. Tres letras escritas. Y una hoja rota de tanto borrar 😮‍💨\n\nEn el cuaderno mágico las letras vienen hundidas: el lápiz sigue el camino. La tinta se borra sola y la misma hoja se usa otra vez. Son cuatro cuadernos: letras, números, dibujo y sumas.\n\n¿Qué letra le cuesta más al suyo? 👇",
+   "etiquetas": "#tareasencasa #aprenderaescribir #preescolar #mamasecuador #tumarca",
+   "fecha": "2027-01-07",
+   "hora": "19:30"
+  },
+  {
+   "id": "5-quitele-la-tablet",
+   "dia": "Viernes",
+   "tipo": "dolor + producto",
+   "tema": "mesa proyectora jirafa",
+   "producto": "mesa-jirafa",
+   "titular": "Quítele la tablet y cuente hasta 3",
+   "mecanismo": "Dolor 9 del banco: quitarle la tablet termina en gritos. Videojuego de casa con cuenta regresiva; se cambia la pantalla por el dibujo",
+   "voz_texto": [
+    "Quítele la tablet, y cuente hasta tres.",
+    "Uno. Dos.",
+    "Ya puso horarios. Ya la escondió. Ya dijo: cinco minutos y nada más.",
+    "No se la quite y ya. Cámbiesela por algo.",
+    "Esta jirafa proyecta el dibujo en la hoja, y solo hay que repasarlo con el lápiz.",
+    "Línea por línea, y el dibujo es suyo.",
+    "Cambia el disco, y sale otro.",
+    "¿Cuánto aguanta el suyo sin pantalla? Escríbalo abajo."
+   ],
+   "texto": "Quítele la tablet y cuente hasta tres. Uno. Dos… 🙉\n\nNo se la quite y ya: cámbiesela por algo. La mesa jirafa proyecta el dibujo sobre la hoja y solo hay que repasarlo con el lápiz. Cambia el disco y sale otro 🦒\n\n¿Cuánto aguanta el suyo sin pantalla? Escríbalo abajo 👇",
+   "etiquetas": "#sinpantallas #niñosytablet #actividadesparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-08",
+   "hora": "19:30",
+   "pausas": {
+    "1": 1.5
+   }
+  },
+  {
+   "id": "6-fotos-del-piso",
+   "dia": "Sábado",
+   "tipo": "humor + producto",
+   "tema": "cámara para niños",
+   "producto": "camara",
+   "titular": "¿Quién tomó 214 fotos del piso?",
+   "mecanismo": "Dolor 20 del banco: le quita el celular a cada rato. Las fotos inútiles caen y llenan la pantalla; la solución es una cámara de su tamaño",
+   "voz_texto": [
+    "¿Quién tomó doscientas catorce fotos del piso?",
+    "Y treinta de su dedo. Y una de usted, dormida.",
+    "Ya puso clave. Se la aprendió.",
+    "Dele una cámara que sí sea suya.",
+    "Es de su tamaño: toma fotos y videos, y los ve en su pantalla.",
+    "Su celular vuelve a ser suyo.",
+    "Y mire cómo la ve ella.",
+    "¿Cuántas fotos borró usted esta semana?"
+   ],
+   "texto": "214 fotos del piso. 30 de su dedo. Y una de usted, dormida 😂\n\nYa puso clave… y se la aprendió. Dele una cámara que sí sea suya: de su tamaño, toma fotos y videos, y los ve en su pantalla 📷\n\n¿Cuántas fotos borró usted esta semana? Cuéntenos 👇",
+   "etiquetas": "#cosasdeniños #humordemamas #camaraparaniños #mamasecuador #tumarca",
+   "fecha": "2027-01-09",
+   "hora": "19:30"
+  },
+  {
+   "id": "7-mama-contra-el-jarabe",
+   "dia": "Domingo",
+   "tipo": "humor + producto",
+   "tema": "Kids Multi & Omegas",
+   "producto": "omegas",
+   "titular": "Asalto 1: mamá contra el jarabe",
+   "voz": "es-MX-JorgeNeural",
+   "mecanismo": "Dolor 17 del banco (sale de los chats): la pelea por el jarabe de vitaminas o la pastilla. Juego de pelea de los noventa en tres asaltos",
+   "voz_texto": [
+    "Primer asalto: el jarabe de vitaminas.",
+    "Lo escupió. En su blusa.",
+    "Segundo asalto: la pastilla.",
+    "La escondió debajo de la lengua.",
+    "Tercer asalto: una gomita.",
+    "Multivitamínico con omegas. Cuatro al día.",
+    "No reemplaza la comida: la complementa.",
+    "¿Quién gana en su casa? Escríbalo abajo."
+   ],
+   "texto": "Asalto 1: el jarabe de vitaminas. Lo escupió. En su blusa 🥊\nAsalto 2: la pastilla. La escondió debajo de la lengua.\nAsalto 3: una gomita.\n\nKids Multi & Omegas: multivitamínico con omegas, en gomitas. Cuatro al día, como dice la etiqueta. Es un suplemento: no reemplaza la comida ni un medicamento.\n\n¿Quién gana en su casa? 👇",
+   "etiquetas": "#vitaminasparaniños #humordemamas #cosasdeniños #mamasecuador #tumarca",
+   "fecha": "2027-01-10",
+   "hora": "19:30",
+   "pausas": {
+    "1": 0.45,
+    "3": 0.45
+   }
+  },
+  {
+   "id": "8-no-le-diga",
+   "dia": "Lunes",
+   "tipo": "consejo + producto",
+   "tema": "gomitas de magnesio",
+   "producto": "gomitas",
+   "titular": "Se lo dijo diez veces. Y nada",
+   "mecanismo": "Formato que más vistas tiene en sus guardados (respuestas tapadas, 4 M). Abre con el dolor de repetir todo diez veces",
+   "voz_texto": [
+    "Se lo dijo diez veces. Y nada.",
+    "No le diga: ya duérmete.",
+    "Mejor dígale: ¿cuento corto, o cuento largo?",
+    "Cuando escoge, siente que manda.",
+    "No le diga: apaga eso ya.",
+    "Mejor dígale: un dibujo más, y apagamos.",
+    "No le diga: tómate esto.",
+    "Mejor dígale: ya toca su gomita de la noche.",
+    "Es de magnesio, sin azúcar. La etiqueta dice: apoyo para la calma y la relajación.",
+    "No diga: luego lo busco.",
+    "Mejor, guárdelo ahora."
+   ],
+   "texto": "Se lo dijo diez veces. Y nada 🙃 Cambie la frase:\n\nTres frases que se dicen todas las noches… y con qué cambiarlas 🌙\n\n❌ «Ya duérmete»  ✅ «¿Cuento corto o cuento largo?»\n❌ «Apaga eso ya»  ✅ «Un dibujo más, y apagamos»\n❌ «Tómate esto»  ✅ «Ya toca su gomita de la noche»\n\nLa de la foto es la gomita de magnesio Kids: 100 mg por porción, sin azúcar, desde los 2 años. Su etiqueta dice «apoyo para la calma y la relajación». Es un suplemento, no un medicamento ni una golosina.\n\nGuárdelo para esta noche 📌",
+   "etiquetas": "#crianzarespetuosa #rutinadenoche #mamasecuador #gomitasdemagnesio #tumarca",
+   "fecha": "2027-01-11",
+   "hora": "19:30"
+  }
+ ]
+}

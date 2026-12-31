@@ -1,0 +1,165 @@
+# Índice de las clases (158)
+
+Este kit trae el índice, no las fichas. Para ver una clase: `https://www.youtube.com/watch?v=<id>` (la skill `claude-real-video` la transcribe). Los títulos son los originales.
+
+## Videos
+- `FFDiah7vHjw` 28m · how to reinvent yourself in 2027 (witness protection method)
+- `cb7S1v8Cm9o` 23m · 27 weirdly specific purchases that made me rich, jacked and productive
+- `xXEjRe1F9Ak` 21m · everything i learned running meta ads in 2026 (in 21 minutes)
+- `BMtXze0kUaI` 13m · you found a winning ad… now what? (how to escape the creative rat race)
+- `1XhpB0-vckw` 25m · f*ck it. ZERO to $1k/day in 3 days with ai dropshipping. [full case study]
+- `iuz6KLRH7_g` 18m · how to make AI animations ads that print (full workflow + skill)
+- `IIm60Qk4VEs` 33m · copy my landing page template, it made me $1.4m in 30 days
+- `VbP_PTYcyDA` 18m · how i print $42k/day with AI dropshipping (more addicting than gambling)
+- `1KrsOagtWgM` 18m · i asked claude to find me a $1k/day product (it worked)
+- `Lr8uwWz3LYc` 23m · r3tarded habits that made me rich (TIER LIST)
+- `XlCQPnZ2gfA` 27m · Neuroscience Confirms: this is what makes people buy from your ads
+- `JMw6SmRdYQY` 21m · the entire meta ads algorithm explained in 21 mins
+- `zJijWXTaJDU` 5m · stop trying to save your f*cking friends
+- `PTvIYH8hDxU` 20m · i tried running only AI ads for 30 days (it printed lol)
+- `VLxfXmciOuo` 19m · how to print money with AI (before NPCs ruin it)
+- `EX_5KEdQkWA` 10m · i tried staring at a wall everyday for 30 days (better than adderall)
+- `r3Ozh7EtoEw` 16m · i asked claude to build me a $5k/day website (it worked lol)
+- `P89kf79DNco` 13m · things secretly keeping you broke as f*ck (TIER LIST)
+- `2QJLri6yB2Q` 15m · how i create AI ads w/ higgsfield that print (r3tard proof)
+- `SDo2mMM4XYo` 8m · the antidote to mediocrity
+- `1w9UYWm9Bgs` 71m · 8 years of marketing advice in 70 minutes
+- `f_z9G3_BsBU` 22m · 21 ways to reprogram your brain to get rich as f*ck
+- `atZEdModey4` 26m · how to turn any product into a money printer w/ branded dropshipping
+- `xfs8OsAQKnM` 24m · the kind of focus that makes you immune to distraction
+- `YjillL59EfE` 14m · how to get disgustingly rich with AI image ads (someone patch this)
+- `Ed7AUL3n7Dw` 14m · how to unf*ck your bank account in 2026
+- `yxRS7LFwJXM` 18m · 10 brutal lessons after making $9,867,257 in 2025 w/ branded dropshipping
+- `cuLWfhHTW6k` 16m · how to print money online (easier than scrolling youtube)
+- `QdDY2rYRssU` 10m · instant gratification is a cheat code, actually
+- `uE4IHDtsDpA` 1m · how to create unlimited hooks with AI that print money (in just 49 sec)
+- `6IrAjM95X2k` 25m · books that will make you dangerous (TIER LIST)
+- `z4UAXut0kCA` 14m · how to test facebook ads post andromeda update
+- `0Y1lK-1szic` 24m · things i stopped doing that made me rich (TIER LIST)
+- `bBjYDak1dRI` 31m · how i make $535k/mo with landing pages that look like sh*t
+- `IHlxc1alBI0` 22m · how to find winning products for branded dropshipping in 2026 (works for r3tards)
+- `UdpcMriclHY` 20m · shopify advice that will ACTUALLY make you print (from an 8-fig operator)
+- `T6_rs_Qf_6A` 70m · how to reinvent yourself in 90 days to become rich as f*ck
+- `SqaFKi7D4pQ` 13m · how to create AI video ads with Sora 2 that print (this feels illegal)
+- `-aOvW4Ts5DA` 7m · this video will find you when you’ve lost your purpose (it's dark)
+- `rlsHAWkeS3M` 16m · why your ads are performing like sh*t (urgent andromeda update)
+- `hkOYEgELi5s` 14m · 37 money making secrets to instantly make your ads more profitable
+- `5TKLFZLS2mo` 9m · watch this for 9 minutes and you'll never get burnt out again 
+- `VoPcsLlPebE` 10m · how to literally force yourself to make more money (even if you're broke)
+- `chJnXBGbdMs` 10m · how to "dry test" products to make f*ck you money with branded dropshipping
+- `HrwiDr66cow` 13m · how to use "XP farming" to get rich as f*ck
+- `jsTfyQA5sCA` 20m · how i print $22k/day with video ads (made for smoothbrains)
+- `_9TkNDgYJwc` 16m · how i build quiz funnels that make $1,073,966/mo with branded dropshipping
+- `jWkR-tifY-U` 12m · when i stopped giving a f*ck… i started making bank | the law of detachment
+- `8Nv0kfGPob8` 20m · gimme a white monster & wifi and i’ll print $100k w/ branded dropshipping from scratch
+- `QwZPcikv11Q` 19m · ranking fastest ways to $10,000/mo in 2025 (TIER LIST)
+- `uMoDlQftwWw` 18m · how i print $44k/day with AI image ads (spoonfeeding you mfers)
+- `IBa151NIXoA` 10m · copy deez nuts.
+- `vrhTmQkOCjE` 20m · WARNING: this video may cause you to make $1,000,000 with one product
+- `SHrWRvcuf9o` 12m · 7 weird (and slightly autistic) habits that made me rich
+- `gq1L2g67ylk` 27m · 1 product. 3 AI tools. i make $23k/day. (no original thoughts needed)
+- `qOhaaFjN-Vw` 8m · how to gaslight yourself into making $10k/mo (no IQ needed)
+- `BzBvOCo05eg` 20m · dropshipping advice that is f*ckin r3tarded (TIER LIST)
+- `_bb-jz3F9fs` 18m · how to make a sh*t ton of money with facebook ads
+- `ZCfqxW7yVss` 12m · day in the life of a psycho millionaire
+- `mNjovxDwbaA` 18m · AI found the product. AI made the ads. i make $305k/mo. (this feels illegal)
+- `pqIStDCvH3w` 14m · how to print money online in 2025 (even if you're r3tarded)
+- `SDld1RtURh0` 12m · you don't FIND winning products. you CREATE them. (winning products are a lie)
+- `Igtn1ehpV7Q` 9m · to win, you must become dangerous. (how to kill your inner b*tch)
+- `gibfOUrovCg` 36m · f*ck it. ZERO to $1,000/day with branded dropshipping (FULL COURSE)
+- `ZHrsV0kvm6E` 7m · you keep saying "tomorrow" like it's a real day.
+- `q0ErviKwR5U` 15m · AI + branded dropshipping = f*ck you money (AI TIER LIST)
+- `VaPTvSM4y94` 18m · the male version of onlyfans.
+- `Em2quJLRlkA` 13m · f*ck revenue. i made $28,489 in profit last week w/ branded dropshipping (profitmaxxing explain
+- `-qYann7hy0o` 10m · how to unf*ck your mind so that hard things become easy
+- `Kl9QvifZFAE` 9m · how i generate $10k/day ad hooks with this new AI
+- `0KB3EiRkDIM` 18m · how to become an "incognito millionaire" with branded dropshipping
+- `67XVm9HptGc` 13m · productivity hacks that ACTUALLY made me rich
+- `JEF1rn8Xk2Q` 13m · pls don't copy this $12,475/day product research strategy (seriously)
+- `fYODZCW0SD4` 20m · how i write advertorial landing pages that make me $1.3m/mo only using AI (prompts included)
+- `kZxY6e2DNZo` 22m · fine shyt left me. but i made $11,570 yesterday with branded dropshipping
+- `inbRdxr5XW4` 20m · unpopular books that made me rich (TIER LIST)
+- `zEIYWXtm-Ww` 30m · $1,525,513 with video sales letters | how to write VSL ads for branded dropshipping
+- `9jmDlARVi58` 15m · i’m pretty r3tard3d but i made $7.69m in 12 months with branded dropshipping
+- `d6Dru8yDcaw` 18m · “addiction hacking” is the easiest way to make f*ck you money.
+- `bSMAmg0dp_E` 16m · how i made $465k in 90 days selling products to women (i still can’t talk to one)
+- `VxgRCUOCX9Q` 9m · this new AI found me a $371k/mo winning product in 9 mins (not ChatGPT)
+- `Gzb-Dxh2KDE` 23m · how to make $10,840 per day with branded dropshipping [FULL CASE STUDY]
+- `KoOVZRnNW6A` 23m · exposing my $1m "chad" funnel (branded dropshipping)
+- `hyMCw6X3lxk` 14m · watch this to get poor in 2025
+- `ERs3vo6vMhM` 30m · f*ck it. full video ads course for branded dropshipping ($542k creative strategy)
+- `WuGtLrYV_CE` 18m · $8.51m in 12 months. 7 things the gurus won't teach you (branded dropshipping)
+- `GNGIhvvp8HE` 19m · how to make more money than an OnlyFans model in 2025
+- `1eo6yya0O0c` 14m · POV: it's 2am and you decide to get your sh*t together
+- `LSkBPUeTfUs` 18m · habits that made me rich but they get increasingly more outrageous
+- `rOHwWd0dhIk` 23m · yup. i made $326,467 in 30 days with branded dropshipping
+- `XOJEO9Z1q3A` 13m · i locked myself in a room until i made $50k/mo
+- `v3pyJe9Enzw` 19m · this feels illegal, but it makes me $13,369 per day
+- `UpyHNr1hdH4` 20m · i made $3,919,158 branded dropshipping "saturated products" (it worked lol)
+- `M0N7Bb6LDk4` 18m · best ways to make money online in 2025 (TIER LIST)
+- `eKIMDsVRdYM` 15m · how to make "f*ck you" money with branded dropshipping
+- `2XG8McHVSeY` 19m · winning products are a lie.
+- `Q12ZHy6bUhc` 14m · i understand it now ($189k/mo branded dropshipping strategy)
+- `Z2DPteoFsJ0` 25m · POV: you made $634k with branded dropshipping in 90 days (copy me)
+- `zKxTwSq-gv8` 19m · weird habits that ACTUALLY made me rich (TIER LIST)
+- `wOM06W8zmO0` 15m · if you need to make $10k in 30 days watch this
+- `bey648Li0j4` 19m · $207k/mo NEW facebook ads targeting strategy for branded dropshipping
+- `H3XzZfmy4U4` 28m · POV: you're just a chill guy making $643,797 with branded dropshipping
+- `ygZmi1tSvuQ` 19m · things that kept me broke (TIER LIST)
+- `TMvyi6kq1Ew` 26m · $250,176 in 30 days branded dropshipping | how to create winning video ads
+- `ssV0Jms9Xxs` 11m · How To Find Winning Products For Dropshipping (FREE Product Research Method)
+- `8SFz75J4pjY` 32m · FREE Facebook Ads Course For Shopify Dropshipping - 2024 Tutorial For Beginners
+- `X-1V2i_n7UA` 27m · i made $639,513.58 in 90 days with branded dropshipping (just copy me)
+- `t6FOo1S21KE` 8m · i locked myself in a room until i made $10k per month
+- `7t7V51ThlmI` 19m · $297k In 31 Days With Dropshipping | How To Design A Branded One Product Store (Step-By-Step)
+
+## Directos
+- `0n8QZs1zKB8` 54m · 25 mistakes that will keep you broke in 2027 (it’s dark)
+- `zM_2sAHJljk` 55m · Q&A: what you need to start ecom, when to kill a product, and why being average should terrify 
+- `bmeJZVL8UdM` 63m · i buy products for $4 and sell them for $50 (copy me)
+- `G5V6Xkpr24o` 53m · your ad hooks are probably sh*t. lemme spoonfeed you mfs
+- `c_SQIAHbfDg` 57m · Q&A: how to achieve your goals faster, the unwritten rules of meta , and levels of ecom
+- `LCqJirf-drw` 51m · what testing 1,513 ads in 30 days taught me about the meta ads algorithm
+- `Y6BlqrfTtpc` 62m · Q&A: AI in ecom, building addictions that make you rich, and how to keep PUSHING
+- `huisPEe5rt4` 57m · Q&A: why most beginners fail in ecom, media buying strategies, & product research criteria
+- `d6EbMXoSkEs` 64m · LIVE: how to rewire your brain to achieve anything you want.
+- `ZbRDqdLoZcw` 54m · LIVE: the 5 r3tarded beliefs that keep 99% of people broke
+- `PsnJDRM_XXw` 47m · watch this video if you have ad depression.
+- `0ifprFNZXBc` 58m · 16 ways to increase your AOV faster than you last in bed
+- `czVXBt2z7ns` 66m · LIVE: ask me anything.
+- `CvLkVK9oEFA` 60m · Q&A: how to not get burnt out, create better ads, and make data based decisions
+- `IPr7PpM6ce0` 36m · LIVE: variable stacking. (the secret to scaling your ads fast af)
+- `kJxzQ3z98po` 63m · LIVE: dropshipping mistakes but they increasingly lost me more money
+- `_C4DvO1n0uk` 69m · LIVE: applied consciousness. (pt 2)
+- `MhYVnKEDwAU` 61m · Q&A: reality of selling in the US, how to lower CPMs, and building the right funnel
+- `orvMR2UCKpc` 66m · LIVE: ask me anything. (brutally honest)
+- `vbryec6YeCw` 76m · LIVE: limiting beliefs that're keeping you broke. (TIER LIST)
+- `Uf2EHVmHP8E` 72m · AMA: When you should start running ads, the real definition of success, and tariff updates...
+- `Ued4VjSYQes` 59m · LIVE: how to make 10k/day ads with AI
+- `tGun6LLHSV4` 70m · LIVE: ChatGPT vs Claude for AI copywriting (who will win?!)
+- `86d_BmuRHh0` 52m · AMA: why you're not scaling, writing copy that prints, mastering your mindset
+- `U9tm9be1moI` 43m · LIVE: how to win.
+- `IJSZ0TeHMEE` 54m · AMA: running paid ads, copywriting secrets, and how to reach your potential
+- `MaY2pqLuoYM` 69m · LIVE: how to become a money magnet.
+- `H8VPR6TuU48` 44m · AMA: how to 10x learning speed, lower ad costs, and balance women
+- `183HYxA0iQE` 67m · LIVE: ask me anything.
+- `TjalJqBT8G0` 75m · live: applied consciousness.
+- `M17PpVSscic` 64m · LIVE: breaking down winning ads & advertorials.
+- `2SgnaKX-18c` 63m · LIVE: ranking my top 10 favorite books of all time
+- `65cPd8ZC_sY` 77m · LIVE: ask me anything.
+- `Q4wHaz8fL4E` 69m · LIVE: how to make any product a winner.
+- `uZ9qUsvsz_w` 74m · LIVE: ask me anything.
+- `42Ur0PFMxlk` 70m · LIVE: 13 psychology hacks to make you more $$$
+- `wol1me8hSC4` 84m · LIVE: how to master any skill.
+- `Mr-PSMqWajg` 102m · LIVE: ask me anything.
+- `ebP06NhGMKw` 68m · LIVE: how i'd go from zero to 10k/day with branded dropshipping
+- `gYxxmXyTmdc` 58m · LIVE: winning products are a lie.
+- `ZeIonf3QE6o` 74m · LIVE: ask me anything.
+- `ra-fYXv1-2k` 72m · LIVE: the spiritual side of money & success
+- `3mmUC2QHsPg` 74m · LIVE: how to make 100k/mo branded dropshipping (chill guy method)
+- `kUdr60Ol-xI` 66m · LIVE: why didn't the gurus teach me this lol
+- `BxqOsfu6izA` 84m · LIVE: how to make $6k/day with branded dropshipping
+- `vR0ZmgYtSJE` 45m · LIVE: fear is not real.
+- `S-Wgr7eD3IA` 52m · LIVE: Breaking Down A $3m/Mo Funnel (With Examples)
+- `WVCH-E19eHg` 32m · How to build 7-figure landing pages
+- `AVoqBMYpdxI` 22m · How to find $10k/day winning products
