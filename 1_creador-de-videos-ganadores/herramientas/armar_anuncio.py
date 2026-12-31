@@ -21,7 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 import efectos as sonidos
-from comun import FPS, FUENTES, H, RAIZ, W, correr, duracion
+from comun import FPS, FUENTES, H, RAIZ, W, correr, duracion, tiene_audio
 
 SFX_GHOST = Path.home() / ".claude" / "skills" / "ghost-editor" / "library" / "sfx"
 COLORES = {"tarjeta_fondo": "#FFF6F0", "tarjeta_texto": "#8B1E5C", "cierre_fondo": "#C2185B", "cierre_texto": "#FFFFFF",
@@ -333,6 +333,8 @@ def final(p, rapido, salida):
     fines = [c["en"] for c in p.cortes[1:]] + [p.fin]
     for c, fin in zip(p.cortes, fines):
         if c["audio"]:
+            if not tiene_audio(c["clip"]):
+                raise SystemExit(f"El corte de {c['clip']} pide \"audio\": true, pero ese clip no tiene sonido. Quite esa opción.")
             ms, d = int(c["en"] * 1000), fin - c["en"]
             vol = c["audio"] if isinstance(c["audio"], (int, float)) and c["audio"] is not True else 1.0
             pista(c["clip"], f"atrim=0:{d:.3f},afade=t=in:d=0.02,afade=t=out:st={max(0, d - .03):.3f}:d=0.03,volume={vol},adelay={ms}|{ms}",

@@ -39,6 +39,11 @@ def duracion(archivo):
     return int(h) * 3600 + int(m) * 60 + float(s)
 
 
+def tiene_audio(archivo):
+    r = subprocess.run([ffmpeg(), "-i", str(archivo)], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return "Audio:" in r.stderr
+
+
 def clave(nombre):
     """Lee una clave de la variable de entorno o del .env de la raíz. Nunca la imprime."""
     if os.environ.get(nombre):
